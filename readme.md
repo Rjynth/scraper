@@ -30,8 +30,8 @@
 1. Клонируйте репозиторий:
 
    ```bash
-   git clone ____
-   cd ____
+   git clone https://github.com/Rjynth/scraper.git
+   cd scraper
    ```
 2. Установите зависимости:
 
